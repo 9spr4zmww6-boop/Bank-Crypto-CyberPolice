@@ -1,0 +1,14 @@
+body { font-family: Arial, sans-serif; }
+.hero {
+  padding: 80px 0;
+  background: linear-gradient(135deg,#0d6efd,#003a8f);
+  color:white;
+  text-align: center;
+}
+.card { border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,.1); }
+.footer { padding:15px;background:#f1f1f1;text-align:center; }
+.bank-card { max-width:360px; height:200px; background:linear-gradient(135deg,#1a73e8,#0b3c91); border-radius:18px; color:white; padding:20px; box-shadow:0 10px 25px rgba(0,0,0,.25); margin-bottom:20px; }
+.bank-card .logo { font-weight:bold; }
+.bank-card .chip { width:45px; height:35px; background:gold; border-radius:6px; margin:20px 0; }
+.bank-card .number { letter-spacing:3px; font-size:18px; }
+.bank-card .holder { font-size:14px; margin-top:15px; }
